@@ -7,6 +7,7 @@ import Main from './Navigators/Main';
 import { Provider } from 'react-redux';
 import store from './Redux/store';
 import Toast from 'react-native-toast-message';
+import DrawerNavigator from './Navigators/DrawerNavigator';
 
 export default function App() {
   return (
@@ -16,7 +17,8 @@ export default function App() {
 
           <Header />
           {/* <ProductContainer /> */}
-          <Main />
+          {/* <Main /> */}
+          <DrawerNavigator />
         </PaperProvider>
       </NavigationContainer>
       <Toast />
